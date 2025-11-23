@@ -1,0 +1,49 @@
+# Simple Configuration for KuCoin Spot + Gemini System
+
+# Trading pairs to monitor
+trading:
+  symbols:
+    - "BTC-USDT"
+    - "ETH-USDT"
+    - "SOL-USDT"
+
+  # How often to analyze (seconds)
+  analysis_interval: 60
+
+  # Trading parameters
+  min_order_size: 10  # USDT
+  max_order_size: 1000  # USDT
+
+  # Use sandbox for testing
+  use_sandbox: true
+
+# Gemini AI Configuration
+gemini:
+  model: "gemini-2.5-flash"  # Free tier, fast
+  temperature: 0.3  # Lower = more deterministic
+  max_tokens: 8192
+  requests_per_minute: 15  # Free tier limit
+
+# Risk Management
+risk:
+  max_position_size: 0.1  # 10% of capital per trade
+  max_daily_loss: 0.05  # 5% max daily loss
+  max_open_positions: 3
+  min_confidence: 70  # Minimum confidence to trade (0-100)
+  risk_reward_ratio: 2.0  # Minimum 1:2 risk/reward
+
+# Pattern Discovery Settings
+pattern_discovery:
+  enabled: true
+  lookback_candles: 500  # Number of candles to analyze
+  min_pattern_confidence: 60  # Minimum confidence for pattern
+
+# Database
+database:
+  type: "sqlite"
+  path: "data/trading.db"
+
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/gemini_trading.log"

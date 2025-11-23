@@ -1,0 +1,77 @@
+# Configuration for KuCoin Multi-Agent Trading System
+
+# Google Vertex AI Settings
+vertex_ai:
+  project_id: "your-project-id"
+  location: "us-central1"
+  model: "gemini-2.5-pro"
+
+# KuCoin API Settings
+kucoin:
+  api_key: ${KUCOIN_API_KEY}
+  api_secret: ${KUCOIN_API_SECRET}
+  api_passphrase: ${KUCOIN_API_PASSPHRASE}
+  url: "https://api.kucoin.com"
+  sandbox: false  # Set to true for testing
+
+# Trading Configuration
+trading:
+  symbols:
+    - "BTC-USDT"
+    - "ETH-USDT"
+    - "SOL-USDT"
+  timeframe: "15min"  # Trading timeframe
+  interval: 60  # seconds between trading cycles
+  min_trade_size: 10  # USDT minimum
+  max_trade_size: 1000  # USDT maximum
+
+# Risk Management Settings
+risk:
+  max_daily_loss: 0.02  # 2% maximum daily loss
+  max_position_size: 0.1  # 10% of portfolio per position
+  max_drawdown: 0.05  # 5% maximum drawdown
+  risk_reward_ratio: 2.0  # Minimum risk/reward ratio
+  max_open_positions: 5  # Maximum concurrent positions
+  correlation_threshold: 0.7  # Maximum correlation between positions
+
+# Database Configuration
+database:
+  type: "sqlite"
+  name: "trading_system"
+
+# Monitoring & Dashboard
+monitoring:
+  dashboard_port: 8501
+  update_interval: 5  # seconds
+  alerts_enabled: true
+  alert_email: "your-email@example.com"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  file: "logs/trading_system.log"
+  max_size: "100MB"
+  backup_count: 10
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Technical Indicators Configuration
+indicators:
+  rsi:
+    period: 14
+    overbought: 70
+    oversold: 30
+  macd:
+    fast: 12
+    slow: 26
+    signal: 9
+  bollinger_bands:
+    period: 20
+    std_dev: 2
+  ema:
+    periods: [9, 21, 50, 200]
+  atr:
+    period: 14
+  stochastic:
+    fastk: 14
+    slowk: 3
+    slowd: 3
