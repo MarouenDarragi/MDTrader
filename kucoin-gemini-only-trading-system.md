@@ -6,7 +6,7 @@
 ## 📌 Vision du Projet
 
 ### Objectif Principal
-Créer un système de trading **100% autonome** utilisant **exclusivement Google Gemini Flash 2.5** pour analyser le marché spot de KuCoin, découvrir des patterns cachés et exécuter des trades sans intervention humaine.
+Créer un système de trading **100% autonome** utilisant **exclusivement Google Gemini Flash 2.5** pour analyser le marché spot de KuCoin , découvrir des patterns cachés et exécuter des trades sans intervention humaine.
 
 ### Pourquoi Gemini Flash 2.5 ?
 - **Gratuit** jusqu'à 15 RPM (requests per minute)

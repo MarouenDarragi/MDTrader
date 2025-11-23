@@ -1,6 +1,6 @@
 """
 Gemini Trading Brain - Pattern Discovery & Decision Making
-Uses Google Gemini Flash 2.5 (FREE tier) exclusively for market analysis
+Uses Google Gemini Flash 2.5 (FREE tier) exclusivelyyy for market analysis
 """
 
 import os
