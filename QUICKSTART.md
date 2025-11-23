@@ -6,7 +6,7 @@ Get your KuCoin SPOT + Gemini trading system running in 5 minutes!
 
 - [ ] Python 3.10+ installed
 - [ ] Google Gemini API key (FREE tier available)
-- [ ] KuCoin account (optional for public data, required for trading)
+- [ ] KuCoin account (optiffonal for public data, required for trading)
 
 ## Setup Steps
 
